@@ -42,6 +42,7 @@ connection = engine.connect()
 
 ### 注意事项
 (1) mysql使用的是PyMysql包,而不是mysql-python包
+
 (2) oracle使用的是cx_Oracle包, 这里通过wheel .whl方式安装. 步骤为:
 
 	(2.1) pip install wheel
