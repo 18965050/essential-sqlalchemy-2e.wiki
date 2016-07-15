@@ -40,4 +40,16 @@ connection = engine.connect()
 ```
 
 
+### 注意事项
+(1) mysql使用的是PyMysql包,而不是mysql-python包
+(2) oracle使用的是cx_Oracle包, 这里通过wheel .whl方式安装. 步骤为:
+
+	(2.1) pip install wheel
+	(2.2) 在 http://www.lfd.uci.edu/~gohlke/pythonlibs/ 网站下载 cx_Oracle-5.2.1+oci12c-cp35-none-win_amd64.whl文件,注意此文件使用的是oracle12的驱动
+	(2.3) 到oracle官网下载 instantclient-basic-windows.x64-12.1.0.2.0.zip 驱动并解压缩
+	(2.4) 使用此驱动有两种方式: 将oci.dll文件拷贝到$PYTHON_HOME/Lib/site-packages目录下; 或通过 "ctypes.WinDLL('D:/installed/instantclient_12_1/oci.dll')" 方式将dll文件加载到内存中
+
+
+
+
 
