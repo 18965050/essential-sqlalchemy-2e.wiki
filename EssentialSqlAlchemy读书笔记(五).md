@@ -49,6 +49,8 @@ class Order(Base):
 cookie = relationship("Cookie", uselist=False)		#建立一对一的关系
 ```
 
+**注: 关于关系模型的更多介绍可查看官网文档(http://docs.sqlalchemy.org/en/latest/orm/basic_relationships.html)**
+
 ## Working with Data via SQLAlchemy ORM
 
 ### Session
