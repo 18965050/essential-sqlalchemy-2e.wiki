@@ -138,7 +138,7 @@ for row in connection.execute(s):
 print('{} - {}'.format(row.cookie_name, row.inv_cost))
 ```
 
-在使用布尔运算符时,`&, |, 和 ~`分别表示`AND ,OR,NOT`. 使用时需要注意优先级. 比如当
+在使用布尔运算符时,`&, |, 和 ~`分别表示`AND ,OR,NOT`. 使用时需要注意优先级. 
 
 可以通过conjunction函数来组织where条件之间的关系
 ```python
