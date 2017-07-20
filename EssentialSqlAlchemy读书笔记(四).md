@@ -27,7 +27,7 @@ result = connection.execute(ins)	# username要求unique, insert操作破坏了�
 ### 异常处理
 使用`try/except`语句
 
-###事务
+### 事务
 ```python
 transaction = connection.begin()
 transaction.commit()
