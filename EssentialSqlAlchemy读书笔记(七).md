@@ -97,4 +97,3 @@ pip install alembic
 - alembic downgrade <versionNo> [--sql]: 降级,[输出sql语句] 
 - alembic downgrade <versionNo> [--sql]: 升级,[输出sql语句]
 - alembic stamp <versionNo>: 迁移标记
-- 
